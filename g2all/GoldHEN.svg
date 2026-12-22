@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F2D9FF" />
+      <stop offset="100%" stop-color="#D98BFF" />
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <g filter="url(#dropShadow)">
+    
+    <path d="M 33 24 L 46 24 C 49.5 24 51 26 51 29.5 L 51 82 L 42.5 82 L 42.5 32 L 30 32 Z" fill="url(#logoGrad)" />
+    
+    
+    <path d="M 56 24 L 64.5 24 L 64.5 64.5 L 77.5 51.5 C 83.5 45.5 93.5 45.5 99.5 51.5 C 105.5 57.5 105.5 67.5 99.5 73.5 C 93.5 79.5 83.5 79.5 77.5 73.5 L 74.5 70.5 L 80.5 64.5 L 83.5 67.5 C 86.2 70.2 90.8 70.2 93.5 67.5 C 96.2 64.8 96.2 60.2 93.5 57.5 C 90.8 54.8 86.2 54.8 83.5 57.5 L 63 78 C 60.5 80.5 56 78.8 56 75.2 Z" fill="url(#logoGrad)" />
+
+    
+    <g fill="url(#logoGrad)">
+      
+      <circle cx="83.5" cy="60.3" r="1.35" />
+      <circle cx="83.5" cy="64.7" r="1.35" />
+      <circle cx="81.3" cy="62.5" r="1.35" />
+      <circle cx="85.7" cy="62.5" r="1.35" />
+      
+      <circle cx="92.5" cy="60.3" r="1.35" />
+      <circle cx="92.5" cy="64.7" r="1.35" />
+      <circle cx="90.3" cy="62.5" r="1.35" />
+      <circle cx="94.7" cy="62.5" r="1.35" />
+    </g>
+
+    
+    <text x="19" y="106" font-family="Arial, Helvetica, sans-serif" font-weight="300" font-size="18.5" letter-spacing="1.5" fill="url(#logoGrad)">ONE</text>
+
+    
+    <text x="64" y="106" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18.5" letter-spacing="1" fill="url(#logoGrad)">TWO</text>
+  </g>
+</svg>
